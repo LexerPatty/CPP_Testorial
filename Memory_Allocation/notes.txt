@@ -1,0 +1,31 @@
+Static Memory Allocation and Dynamic Memory Allocation 
+
+Static Memory Allocation:-------------------------------------------------
+
+• Compile time allocation
+• Fixed memory size
+• No extra keyword used
+• No deallocation required
+• int arr[10];
+• Stored in stack memory
+• Faster
+• No memory leak
+
+
+
+Dynamic Memory Allocation :-------------------------------------------------
+
+• Run time allocation
+• Vary in size
+• new keyword
+• Deletion required (use delete / delete[]) 
+• int* arr = new int[10];
+• Heap memory used
+• Slower due to overhead
+• Yes Memory leak can happen
+
+
+
+
+Memory Leak :
+It occurs when a program allocates memory but fails to release it 
